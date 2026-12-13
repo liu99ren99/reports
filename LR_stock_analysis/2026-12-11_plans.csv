@@ -1,0 +1,11 @@
+ticker,name,recommended,setup,status,entry,cap,zone_lo,valid_until,stop,target,target2,risk_pct,hold_days,next_earnings,earnings_in_window
+DINO,Hf Sinclair,True,breakout,wide stop,92.57,96.3897,,2026-12-16,81.11,115.49,126.95,0.1238,5,2027-02-17,False
+RPRX,Royalty Pharma Plc Class A,True,breakout,wait,73.15,74.7082,,2026-12-16,68.76,81.93,86.32,0.06,5,2027-02-10,False
+TRV,Travelers Companies,True,breakout,wait,414.87,423.3629,,2026-12-16,389.39,465.83,491.31,0.0614,5,2027-01-20,False
+TGT,Target Corp,False,breakout,wait,180.02,185.254,,2026-12-16,164.31,211.44,227.15,0.0873,5,2027-03-03,False
+MANH,Manhattan Associates,False,breakout,wide stop,264.79,272.623,,2026-12-16,241.29,311.79,335.29,0.0887,5,2027-02-02,False
+RNG,Ringcentral Class A,False,breakout,wide stop,79.38,83.1775,,2026-12-16,67.98,102.18,113.58,0.1436,5,2027-02-18,False
+NUE,Nucor,False,breakout,wait,275.12,284.2395,,2026-12-16,247.76,329.84,357.2,0.0994,5,2027-01-25,False
+EXEL,Exelixis,False,breakout,wait,70.67,72.5583,,2026-12-16,66.86,78.29,82.1,0.0539,5,2027-02-09,False
+HST,Host Hotels & Resorts Reit,False,breakout,ok,26.27,26.8238,,2026-12-16,24.84,29.13,30.56,0.0544,5,2027-02-10,False
+AIZ,Assurant,False,breakout,wait,324.82,331.1437,,2026-12-16,305.84,362.78,381.76,0.0584,5,2027-02-09,False

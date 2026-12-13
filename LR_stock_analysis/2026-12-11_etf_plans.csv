@@ -1,0 +1,36 @@
+tab,group,ticker,name,recommended,setup,status,entry,cap,zone_lo,valid_until,stop,target,target2,risk_pct,hold_days
+sector,Equity Energy,XLE,State Street Energy Select Sector SPDR ETF,True,breakout,wide stop,63.78,65.1797,,2026-12-16,59.58,72.18,76.38,0.0659,5
+sector,Technology,IBB,iShares Biotechnology ETF,True,breakout,wait,228.32,233.4229,,2026-12-16,216.96,251.04,262.4,0.0498,5
+sector,Equity Energy,FXN,First Trust Energy AlphaDEX Fund,True,breakout,wide stop,22.22,22.7499,,2026-12-16,20.63,25.4,26.99,0.0716,5
+sector,Consumer Defensive,XLP,State Street Consumer Staples Select Sector SPDR ETF,False,breakout,wide stop,93.76,95.2025,,2026-12-16,89.43,102.42,106.75,0.0462,5
+sector,Health,XLV,State Street Health Care Select Sector SPDR ETF,False,breakout,wait,186.87,190.1143,,2026-12-16,178.58,203.45,211.74,0.0444,5
+sector,Health,ARKG,ARK Genomic Revolution ETF,False,breakout,ok,45.8,47.9941,,2026-12-16,40.56,56.28,61.52,0.1144,5
+sector,Health,XBI,State Street SPDR S&P Biotech ETF,False,breakout,wait,163.51,168.0351,,2026-12-16,154.37,181.79,190.93,0.0559,5
+sector,Health,IHE,iShares U.S. Pharmaceutical ETF,False,breakout,wait,111.38,113.4701,,2026-12-16,105.6,122.94,128.72,0.0519,5
+sector,Health,FTXH,First Trust Nasdaq Pharmaceuticals ETF,False,breakout,ok,45.15,45.9459,,2026-12-16,43.22,49.01,50.94,0.0427,5
+sector,Health,PPH,VanEck Pharmaceutical ETF,False,breakout,wait,123.17,125.2513,,2026-12-16,117.76,133.99,139.4,0.0439,5
+commodity,Brent crude oil,BNO,"United States Brent Oil Fund, LP ETV",True,breakout,wide stop,60.79,62.7211,,2026-12-16,54.99,72.39,78.19,0.0954,5
+commodity,WTI crude oil,USO,United States Oil Fund,True,breakout,ok,139.72,144.4263,,2026-12-16,125.61,167.94,182.05,0.101,5
+commodity,Gasoline,UGA,United States Gasoline Fund LP,True,breakout,ok,118.87,122.2942,,2026-12-16,109.15,138.31,148.03,0.0818,5
+commodity,Broad commodities,PDBC,Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF,False,breakout,wide stop,13.36,13.5645,,2026-12-16,12.74,14.6,15.22,0.0464,5
+commodity,Natural gas,FCG,First Trust Natural Gas ETF,False,breakout,wide stop,28.28,29.0276,,2026-12-16,26.03,32.78,35.03,0.0796,5
+commodity,Sugar,CANE,Teucrium Sugar Fund ETV,False,breakout,ok,10.92,11.1138,,2026-12-16,10.52,11.72,12.12,0.0366,5
+commodity,Agriculture basket,DBA,Invesco DB Agriculture Fund,False,breakout,ok,26.55,26.774,,2026-12-16,25.99,27.67,28.23,0.0211,5
+commodity,Gold,GLDM,SPDR Gold MiniShares Trust,False,breakout,ok,76.34,78.0326,,2026-12-16,72.38,84.26,88.22,0.0519,5
+commodity,Copper,CPER,United States Copper Index Fund ETV,False,breakout,ok,33.89,34.6208,,2026-12-16,32.02,37.63,39.5,0.0552,5
+commodity,Corn,CORN,Teucrium Corn Fund ETV,False,breakout,wide stop,17.51,17.7468,,2026-12-16,16.79,18.95,19.67,0.0411,5
+commodity,Palladium,PALL,abrdn Physical Palladium Shares ETF,False,breakout,ok,17.57,18.1274,,2026-12-16,16.2,20.31,21.68,0.078,5
+commodity,Wheat,WEAT,Teucrium Wheat Fund ETV,False,breakout,ok,21.27,21.6332,,2026-12-16,20.29,23.23,24.21,0.0461,5
+commodity,Silver,SLV,iShares Silver Trust,False,breakout,ok,42.73,44.4615,,2026-12-16,38.07,52.05,56.71,0.1091,5
+commodity,Precious metals basket,GLTR,abrdn Physical Precious Metals Basket Shares ETF,False,breakout,ok,162.74,167.0114,,2026-12-16,151.55,185.12,196.31,0.0688,5
+bond,Long Government,TLH,iShares 10-20 Year Treasury Bond ETF,True,pullback,ok,95.09,95.09,94.72,2026-12-16,94.34,96.59,97.34,0.0079,5
+bond,Intermediate Government,IEF,iShares 7-10 Year Treasury Bond ETF,True,pullback,ok,91.11,91.11,90.88,2026-12-16,90.63,92.07,92.55,0.0053,5
+bond,Intermediate Core Bond,MBB,iShares MBS ETF,True,pullback,ok,91.16,91.16,90.94,2026-12-16,90.71,92.06,92.51,0.0049,5
+bond,Short Government,SHY,iShares 1-3 Year Treasury Bond ETF,False,pullback,ok,81.27,81.27,81.22,2026-12-16,81.15,81.51,81.63,0.0015,5
+bond,Ultrashort Bond,VFLO,VictoryShares Free Cash Flow ETF,False,breakout,wide stop,51.61,52.4811,,2026-12-16,48.99,56.85,59.47,0.0508,5
+bond,Bank Loan,USFR,WisdomTree Floating Rate Treasury Fund,False,breakout,ok,50.46,50.4755,,2026-12-16,50.41,50.56,50.61,0.001,5
+bond,Corporate Bond,VCSH,Vanguard Short-Term Corporate Bond ETF,False,breakout,wait,77.57,77.7195,,2026-12-16,77.23,78.25,78.59,0.0044,5
+bond,Inflation-Protected Bond,VTIP,Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares,False,pullback,ok,48.67,48.67,48.64,2026-12-16,48.59,48.83,48.91,0.0016,5
+bond,Muni National Interm,JMST,JPMorgan Ultra-Short Municipal Income ETF,False,pullback,ok,50.75,50.75,50.73,2026-12-16,50.7,50.85,50.9,0.001,5
+bond,Emerging Markets Bond,EMB,iShares J.P. Morgan USD Emerging Markets Bond ETF,False,breakout,ok,90.55,90.9769,,2026-12-16,89.95,91.75,92.35,0.0066,5
+bond,High Yield Bond,PEY,Invesco High Yield Equity Dividend Achievers ETF,False,breakout,wait,24.64,25.032,,2026-12-16,23.46,27.0,28.18,0.0479,5
