@@ -1,0 +1,11 @@
+ticker,name,recommended,setup,status,entry,cap,zone_lo,valid_until,stop,target,target2,risk_pct,hold_days,next_earnings,earnings_in_window
+NUE,Nucor,True,pullback,ok,260.46,260.46,255.75,2026-12-23,251.04,279.3,288.72,0.0362,5,2027-01-27,False
+CPAY,Corpay,True,pullback,wait,459.16,459.16,452.36,2026-12-23,445.54,486.4,500.02,0.0297,5,2027-02-03,False
+COKE,Coca Cola Consolidated,True,pullback,wait,218.49,218.49,214.51,2026-12-23,210.51,234.45,242.43,0.0365,5,2027-02-17,False
+PAG,Penske Automotive Group Voting Inc,False,breakout,ok,213.56,214.4437,,2026-12-23,211.57,217.54,219.53,0.0093,5,2027-02-10,False
+DRI,Darden Restaurants,False,pullback,wait,240.61,240.61,237.18,2026-12-23,233.73,254.37,261.25,0.0286,5,2027-03-25,False
+BRK-B,Berkshire Hathaway Inc Class B,False,pullback,ok,575.81,575.81,571.29,2026-12-23,566.76,593.91,602.96,0.0157,5,2027-03-01,False
+EMR,Emerson Electric,False,pullback,ok,162.52,162.52,160.01,2026-12-23,157.44,172.68,177.76,0.0313,5,2027-02-02,False
+MSGK,Msg Knickerbockers Class A,False,breakout,wide stop,338.27,346.9829,,2026-12-23,312.13,390.55,416.69,0.0773,5,2027-02-09,False
+KMX,Carmax Inc,False,breakout,wait,61.84,64.6257,,2026-12-23,53.48,78.56,86.92,0.1352,5,2027-04-13,False
+LPX,Louisiana Pacific,False,breakout,wide stop,77.92,80.6097,,2026-12-23,69.85,94.06,102.13,0.1036,5,2027-02-16,False
